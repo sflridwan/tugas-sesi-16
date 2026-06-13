@@ -1,0 +1,43 @@
+{
+  "name": "orangehrm-cypress-login-tests",
+  "version": "1.0.0",
+  "description": "Cypress test cases dengan intercept untuk login OrangeHRM Demo",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run --spec cypress/e2e/login.cy.js",
+    "test:chrome": "cypress run --spec cypress/e2e/login.cy.js --browser chrome",
+    "test:firefox": "cypress run --spec cypress/e2e/login.cy.js --browser firefox",
+    "test:edge": "cypress run --spec cypress/e2e/login.cy.js --browser edge",
+    "test:headless": "cypress run --spec cypress/e2e/login.cy.js --headless",
+    "test:debug": "cypress run --spec cypress/e2e/login.cy.js --headed --no-exit",
+    "test:video": "cypress run --spec cypress/e2e/login.cy.js --video true",
+    "test:record": "cypress run --spec cypress/e2e/login.cy.js --record",
+    "test:parallel": "cypress run --spec cypress/e2e/login.cy.js --parallel",
+    "lint": "eslint cypress/",
+    "lint:fix": "eslint cypress/ --fix"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "orangehrm",
+    "api-testing",
+    "intercept"
+  ],
+  "author": "Saya Saeful Ridwan - QA Engineer",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^13.6.2",
+    "eslint": "^8.48.0",
+    "eslint-plugin-cypress": "^2.15.1"
+  },
+  "dependencies": {
+    "cypress-xpath": "^2.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
